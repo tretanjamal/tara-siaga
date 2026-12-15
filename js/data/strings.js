@@ -85,7 +85,7 @@ window.STR = {
 
   /* Bahan cetak untuk guru (TAMBAHAN): kartu diskusi per tempat dan lembar mewarnai */
   cetak: {
-    tombolDiskusi: 'Cetak kartu diskusi', tombolMewarnai: 'Cetak lembar mewarnai',
+    tombolDiskusi: 'Cetak kartu diskusi', tombolMewarnai: 'Cetak lembar mewarnai', hakCiptaMewarnai: 'Gambar dibuat dengan AI (ChatGPT).',
     judulDiskusi: 'Kartu Diskusi Tara Siaga',
     pengantar: 'Bacakan pertanyaan, beri waktu murid menjawab, lalu ulangi kalimat aturan bersama. Satu kartu untuk satu pertemuan.',
     pertanyaan: 'Pertanyaan pemantik', aturan: 'Kalimat aturan (diucapkan bersama)', gerakan: 'Gerakan: Berhenti = telapak ke depan, Lihat = tangan di atas mata, Pikir = telunjuk di pelipis, Aman = dua jempol.',
@@ -200,15 +200,16 @@ window.STR = {
       ],
       topik: 'Topik: Situasi Berisiko dan Keselamatan (unit Kesehatan dan Keselamatan).',
       huruf: 'Huruf Grandstander (The Grandstander Project Authors) dan Andika (SIL International), lisensi SIL Open Font License.',
-      kaPengantar: 'Pengembang memakai kecerdasan artifisial (KA) sebagai alat bantu.',
+      /* asal gambar, musik, dan kode yang dibuat dengan AI. Harus sama dengan ringkasan di KREDIT.md */
+      kaPengantar: 'Gambar di gim ini dibuat dengan AI (kecerdasan artifisial).',
       ka: [
-        ['Gambar', 'Latar dibuat dengan ChatGPT (OpenAI), lalu diolah program.'],
+        ['Gambar', 'Latar, hadiah, sampul, dan lembar mewarnai dibuat dengan AI: ChatGPT (OpenAI), 2026.'],
+        ['Tara, tokoh, ikon', 'Digambar dengan kode, dibantu AI: ChatGPT dan Claude.'],
         ['Musik', 'Musik latar dan Lagu Siaga (vokal AI) dibuat dengan Suno.'],
-        ['Kode dan teks', 'Disusun dengan bantuan Claude (Anthropic).'],
-        ['Pemeriksaan', 'Diuji otomatis. Pengembang bertanggung jawab atas isinya.'],
-        ['Saat bermain', 'Tanpa KA, tanpa internet, dan tidak mengirim data apa pun.']
+        ['Kode dan teks', 'Dibantu AI Claude. Pengembang bertanggung jawab atas isinya.'],
+        ['Saat bermain', 'Tanpa AI, tanpa internet, dan tidak mengirim data apa pun.']
       ],
-      kaRujukanJudul: 'Rujukan',
+      kaRujukanJudul: 'Rujukan:',
       kaRujukan: ['Purwarianti, A., dkk. (2025).', 'Panduan Pemanfaatan Kecerdasan Artifisial untuk Guru PAUD, Pendidikan Dasar, dan Pendidikan Menengah.', 'Jakarta: Pusat Kurikulum dan Pembelajaran & Pusat Standar dan Kebijakan Pendidikan.']
     },
     pengembang: {

@@ -204,7 +204,7 @@
       };
       if (jenis === 'referensi') HAL = {
         sumber: function () { return '<p><b>' + esc(D.sumberPengantar) + '</b></p>' + D.sumber.map(pustaka).join('') + '<p>' + esc(D.topik) + '</p><p class="kecil-info">' + esc(D.huruf) + '</p>'; },
-        ka: function () { return '<p>' + esc(D.kaPengantar) + '</p>' + baris(D.ka) + '<p><b>' + esc(D.kaRujukanJudul) + '</b></p>' + pustaka(D.kaRujukan); }
+        ka: function () { var r = D.kaRujukan; return '<p class="sorot-info">' + esc(D.kaPengantar) + '</p>' + baris(D.ka) + '<p class="kecil-info"><b>' + esc(D.kaRujukanJudul) + '</b> ' + esc(r[0]) + ' <i>' + esc(r[1]) + '</i> ' + esc(r[2]) + '</p>'; }
       };
       if (!HAL) {
         /* satu halaman per pengembang (foto, nama, sekolah, kontak, prestasi), berpindah dengan tombol panah kiri dan kanan */
@@ -324,7 +324,7 @@
         html += '<p class="catatan-cetak">' + esc(K.catatanGuru) + '</p>';
       } else {
         Object.keys(ASET.gambar).filter(function (n) { return /^mewarnai-/.test(n); }).forEach(function (n) {
-          html += '<section class="halaman-warna"><h2>' + esc(K.judulMewarnai) + '</h2><img src="' + ASET.gambar[n] + '" alt=""></section>';
+          html += '<section class="halaman-warna"><h2>' + esc(K.judulMewarnai) + '</h2><img src="' + ASET.gambar[n] + '" alt=""><p class="catatan-cetak">' + esc(K.hakCiptaMewarnai) + '</p></section>';
         });
       }
       el.innerHTML = html;

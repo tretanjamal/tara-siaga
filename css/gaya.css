@@ -168,6 +168,8 @@ button { font-family: inherit; color: inherit; }
 .teks-info { display: flex; flex-direction: column; gap: 12px; }
 .daftar-info { margin: 0; padding-left: 32px; display: flex; flex-direction: column; gap: 6px; }
 .sorot-info { font-weight: 700; color: var(--hijau-tua); }
+.panel-referensi .baris-info { gap: 6px; }
+.panel-referensi .baris-info > div { grid-template-columns: 230px 1fr; padding: 3px 14px; }
 .kecil-info { font-size: 21px; color: var(--coklat-tua); }
 .baris-info { display: flex; flex-direction: column; gap: 8px; }
 .baris-info > div { display: grid; grid-template-columns: 300px 1fr; gap: 14px; padding: 6px 14px; border-radius: 14px; background: var(--langit-muda); border: 3px solid var(--lavender-muda); }
@@ -357,5 +359,6 @@ body.foto *, body.kurangi-gerak * { animation: none !important; transition: none
   #cetak ol, #cetak ul { margin: 0; padding-left: 7mm; }
   #cetak .catatan-cetak { font-size: 10pt; color: #6B4A2E; }
   #cetak .halaman-warna { break-after: page; text-align: center; }
-  #cetak .halaman-warna img { max-width: 100%; max-height: 250mm; }
+  #cetak .halaman-warna img { max-width: 100%; max-height: 244mm; }
+  #cetak .halaman-warna .catatan-cetak { margin: 1mm 0 0; }
 }

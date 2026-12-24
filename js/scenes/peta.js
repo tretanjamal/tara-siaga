@@ -4,6 +4,9 @@
   var aktor = null, tara = null, sibuk = false;
   /* ujung tiang papan = letak tempat di gambar peta */
   var PIN = { t1: [330, 300], t2: [270, 530], t3: [640, 400], t4: [1000, 560], t5: [628, 668], pawai: [960, 262] };
+  /* tempat Tara berdiri: di bawah papan, supaya bintang dan jumlah sisik tidak tertutup.
+     T3 di tepi jalan (bukan di badan jalan), T4 di lapangan (bukan di kolam), T5 di samping papan karena dekat tepi bawah layar */
+  var BERDIRI = { t1: [400, 374], t2: [340, 604], t3: [710, 460], t4: [900, 634], t5: [794, 692], pawai: [1030, 336] };
   var SIAP = { t1: true, t2: true, t3: true, t4: true, t5: true, pawai: true };   // tempat yang sudah dibangun
 
   function infoPin(id) {
@@ -27,7 +30,7 @@
     sibuk = true;
     UI.sembunyiTangan(true);
     Voice.stop();   // murid sudah memilih: ajakan Tara berhenti saat itu juga, bukan saat layar berganti
-    var p = PIN[id], x0 = tara.x, y0 = tara.y, x1 = p[0] + 70, y1 = p[1] + 40;
+    var p = BERDIRI[id], x0 = tara.x, y0 = tara.y, x1 = p[0], y1 = p[1];
     tara.pakai(Gambar.tara('bola', { sisik: Save.daftarSisik(), perlengkapan: Save.perlengkapan() }));
     Aud.sfx('whoosh');
     var jarak = Math.hypot(x1 - x0, y1 - y0);
@@ -60,9 +63,9 @@
         root.appendChild(b);
       });
       /* Tara berdiri di tempat terakhir */
-      var dari = PIN[prm.dari] || [130, 640];
+      var dari = BERDIRI[prm.dari] || [200, 680];
       var opsi = { sisik: Save.daftarSisik(), perlengkapan: Save.perlengkapan() };
-      tara = new Aktor(adegan, { x: dari[0] + 70, y: dari[1] + 40, s: 0.55, g: Gambar.tara('senang', opsi) });
+      tara = new Aktor(adegan, { x: dari[0], y: dari[1], s: 0.55, g: Gambar.tara('senang', opsi) });
       tara.putar = function (t, a) { a.sy = 1 + Math.sin(t * 2.4) * 0.014; };
       aktor = [tara];
       root.appendChild(UI.tombolIkon('kembali', STR.tombol.judul, function () { Scenes.go('judul'); }, { x: 14, y: 10, id: 'ke-judul', warna: 'krem' }));

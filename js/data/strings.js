@@ -224,7 +224,9 @@ window.STR = {
             'Juara 1 Lomba Inovasi Guru SMP Kabupaten Sampang 2026',
             'Juara 1 Guru Inspiratif SMP Kabupaten Sampang 2026',
             'Komunitas Belajar Terbaik BLPT Kemendikdasmen 2024'
-          ] },
+          ],
+          /* teks biasa, bukan tautan (CLAUDE.md bagian 2) */
+          bawah: [['Pengembang', 'taneyan.com'], ['CV', 'yukmain.id/tretanjamal']] },
         { foto: 'pengembang-2', fotoAlt: 'Foto Rimawan Haritzah', nama: 'Rimawan Haritzah, S.Pd.', baris: ['Guru SD Negeri Kauman Bantul', 'Tahun pembuatan: 2026'] }
       ],
       sebelum: 'Pengembang sebelumnya', berikut: 'Pengembang berikutnya', halaman: 'Pengembang {i} dari {n}'

@@ -1,7 +1,7 @@
 # KREDIT: Tara Siaga: Ayo Bermain Aman! (107)
 
 Pengembang:
-- Jamaluddin, UPTD SMPN 2 Robatal (Instagram @tretanjamal);
+- Jamaluddin, UPTD SMPN 2 Robatal (Instagram @tretanjamal; pengembang taneyan.com; CV: yukmain.id/tretanjamal);
 - Rimawan Haritzah, S.Pd., Guru SD Negeri Kauman Bantul.
 
 Dibuat untuk Ruang Murid.

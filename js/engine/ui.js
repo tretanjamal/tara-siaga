@@ -216,7 +216,8 @@
           var p = D.orang[k], foto = root.ASET && ASET.gambar[p.foto];
           kartu.innerHTML = '<div class="foto-pengembang">' + (foto ? '<img src="' + foto + '" alt="' + esc(p.fotoAlt) + '">' : '') + '</div>' +
             '<div class="data-pengembang"><b class="nama-pengembang">' + esc(p.nama) + '</b>' + p.baris.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' +
-            (p.daftar ? '<div class="prestasi"><b>' + esc(p.daftarJudul) + '</b>' + daftar(p.daftar) + '</div>' : '');
+            (p.daftar ? '<div class="prestasi"><b>' + esc(p.daftarJudul) + '</b>' + daftar(p.daftar) + '</div>' : '') +
+            (p.bawah ? '<div class="bawah-pengembang">' + p.bawah.map(function (x) { return '<span><b>' + esc(x[0]) + ':</b> ' + esc(x[1]) + '</span>'; }).join('') + '</div>' : '');
           kiri.disabled = k === 0; kanan.disabled = k === n - 1;
           titik.innerHTML = D.orang.map(function (x, j) { return '<span class="' + (j === k ? 'aktif' : '') + '"></span>'; }).join('');
           titik.setAttribute('aria-label', U.fmt(D.halaman, { i: k + 1, n: n }));
